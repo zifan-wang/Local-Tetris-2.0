@@ -2,7 +2,7 @@
 
 Local single-player Tetris with modern rules and a gameplay model close to TETR.IO.
 
-![](\assets\1.png)
+![](/assets/1.png)
 
 ## Features
 
